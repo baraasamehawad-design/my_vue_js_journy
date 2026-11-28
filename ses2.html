@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+        .blue{
+            color: blue;
+        }
+    </style>
+  </head>
+
+  <body>
+    <div id="app">
+  <p v-if="age>=18 && country=='egypt'">Who are uou going to vote for? chooose wisely</p>
+  <p v-else>sorry,but you can't vote</p>
+  <p v-show="showad">you have an offer</p>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <script>
+      const app = Vue.createApp({
+        data() {
+          return {
+      age:14,
+      country:"egypt",
+      showad:true
+          }
+        }
+      })
+      app.mount("#app")
+    </script>
+  </body>
+</html>

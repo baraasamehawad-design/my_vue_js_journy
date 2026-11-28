@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+        .red{
+            color: red;
+        }
+    </style>
+  </head>
+
+  <body>
+    <div id="app">
+
+      <h1>{{ name }}</h1>
+      <p :class="fr">{{age}}</p>
+      <img :src="link" :alt="description" :title="tooltip">
+    </div>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <script>
+      const app= createApp= Vue.crp({
+        data() {
+          return {
+            name: "baraa",
+            age: 13,
+           description:"photo",
+           link: "https://tse2.mm.bing.net/th/id/OIP.qQkBQH7xkJs-088IYfrpbQHaFQ?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+           tooltip:"nature",
+           fr:"red"
+          }
+        }
+      })
+      app.mount("#app")
+    </script>
+  </body>
+</html>

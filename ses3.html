@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+        .blue{
+            color: blue;
+        }
+    </style>
+  </head>
+
+  <body>
+    
+    <div id="app">
+        <input type="text" v-model="newtask" placeholder="sre">
+        <button @click="addtask">Add</button>
+        <ul>
+     <li v-for="task in tasks">
+        {{task}}
+        <button @click="removetask (i)">remove</button>
+     </li>
+        </ul>
+    <!-- <p>{{count}}</p>
+    <button @click="count+=2">click here to add </button>
+    <!-- <li v-for="(value,key) in user">
+     {{key}} : {{value}} 
+     <!-- -->
+    </div>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <script>
+      const app = Vue.createApp({
+        data() {
+          return {
+    //   user:{
+    //     name:"baraa",
+    //     age:13
+    // }
+    newtask:"",
+    tasks:["task1","task2"]
+    // count:0
+          }
+         
+        },
+        methods:{
+           addtask(){
+            this.tasks.push(this.newtask)
+            this.newtask=""
+           },
+           removetask(i){
+            this.tasks.splice(i,1)
+           }
+
+        }
+      })
+      app.mount("#app")
+    </script>
+  </body>
+</html>
