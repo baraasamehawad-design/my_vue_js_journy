@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+   
+  </head>
+  <body >
+    <div id="app">
+        <input type="text" v-model="newitem">
+      <button @click="addit"> Add</button>
+    <ul>
+        <li v-for="item in items">
+            {{item}}</li>
+    </ul>
+
+
+
+        <!-- <button @click="msg"> press here</button>
+        <button @click="increas"> Add 1</button>
+        <button @click="decreas"> Subtract 1</button>
+
+<p>{{counter}}</p> -->
+ <!-- <button @click="showtext"> hide</button>  
+<p v-if="show">text</p> -->
+
+
+
+    </div>
+
+
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <script>
+      const app = Vue.createApp({
+        data() {
+          return {
+            items:["t1","t2"],
+            newitem:""
+            // show:true
+//    counter:0
+          }
+        },
+        methods:{
+            addit(){
+                this.items.push(this.newitem)
+                this.newitem=""
+            }
+
+        // showtext(){
+        //            this.show=!this.show
+        // }
+
+
+            // msg(){
+            //     alert("welcome")
+            // }
+            // increas(){
+            //     this.counter++;
+            // },
+            // decreas(){
+            //    if(this.counter==0){
+            //     return
+
+            //    }
+            //    this.counter--
+            }
+        }
+      )
+      app.mount("#app")
+    </script>
+  </body>
+</html>

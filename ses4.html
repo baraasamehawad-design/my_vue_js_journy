@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+    
+    </style>
+  </head>
+
+  <body>
+    <div id="app">
+<input type="text" v-model="name"placeholder="Enter your name">
+<br>
+<input type="number" v-model="age"placeholder="Enter your age">
+<br>
+<input type="email" v-model="email"placeholder="Enter your email">
+<br>
+<input type="password" v-model="password"placeholder="Enter your password">
+<br>
+<textarea v-model="bio" placeholder="pls enter your bio"></textarea>
+<br>
+<input type="checkbox" v-model="agree">do u agree
+<br>
+<select v-model="Skill">
+  <option value=""disabled>select your skill</option>
+  <option value="Javascript">javascript</option>
+  <option value="css">Css</option>
+  <option value="HTML">hmtl</option>
+</select>
+
+
+<br>
+<input type="radio" v-model="gender" value="male"> male
+<br>
+<input type="radio" v-model="gender" value="female">female
+
+<p v-if="agree"> you're acceptaple</p>
+<p v-else>just  agree already</p>
+<p>{{name}}</p>
+<p>{{age}}</p>
+<p>{{email}}</p>
+<p>{{password}}</p>
+<p>{{bio}}</p>
+<p>{{Skill}}</p>
+<p>{{gender}}</p>
+
+      
+    </div>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <script>
+      const app=Vue.createApp({
+        data() {
+          return {
+          name:"",
+          age: 13,
+          email:"",
+          password:"",
+          bio:"",
+          agree:false,
+          Skill:"",
+          gender:""
+          }
+        }
+      })
+      app.mount("#app")
+    </script>
+  </body>
+</html>
