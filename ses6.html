@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>documents</title>
+  </head>
+  <body>
+    <div id="app">
+        <input type="number" v-model="score" placeholder="enter you're score ">
+            <p>{{status}}</p>
+        <!-- <ul>
+            <li v-for="item in items">
+                {{item.name}} :{{item.price}}
+            </li>
+        </ul>
+        <p>{{total}}</p>
+    <p>{{fullname}}</p> -->
+
+    </div>
+
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <script>
+      const app = Vue.createApp({
+        data() {return{
+        score:0
+        }
+            
+        //   return {
+        //     items:[
+        //     {name:"laptop",price:1000},
+        //     {name:"pc",price:2000},
+        //     {name:"mouse",price:300}
+        //     ]
+        //   fristname:"sa",
+        //   lastname:"ba"
+          },
+                computed:{
+            status(){
+         return this.score>=50  ? "passed" :"failure"
+            }
+            // total(){
+            //     return this.items.reduce((er,io)=> er+io.price ,0)
+            // }
+        //    fullname(){
+        //     return this.fristname + " " + this.lastname
+        //    }
+        }
+        }
+    
+        
+  
+      )
+
+      app.mount("#app")
+    </script>
+  </body>
+</html>
